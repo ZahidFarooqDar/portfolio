@@ -30,9 +30,94 @@ const DEV = {
     'Cloud and tools': ['AWS S3', 'AWS SNS and SQS', 'Redis', 'Git', 'Postman', 'Swagger']
   },
   projects: [
-    { tag: 'Flagship Platform', title: 'Core Vision', desc: 'Scalable educational platform backend powering course delivery, user authentication, and payment workflows.', tech: ['ASP.NET Core', 'SQL Server', 'REST API'], url: 'https://github.com/ZahidFarooqDar/CoreVision', cta: 'Open on GitHub' },
-    { tag: 'API & Payments', title: 'Payment & Auth Gateway', desc: 'Secure role-based authentication with JWT & OAuth paired with Stripe and Razorpay webhook integrations.', tech: ['C#', 'JWT / OAuth', 'Stripe & Razorpay'], url: 'https://github.com/ZahidFarooqDar', cta: 'Explore GitHub' },
-    { tag: 'Cloud Messaging', title: 'Async Event Pipeline', desc: 'High-throughput background processing and caching layer built with Redis, AWS S3, SNS, and SQS.', tech: ['AWS SNS / SQS', 'Redis', 'AWS S3'], url: 'https://github.com/ZahidFarooqDar', cta: 'Explore GitHub' }
+    {
+      tag: 'Healthcare · Live Site',
+      title: 'Valley Care Centre',
+      desc: 'Chiropractic, hijama, acupuncture and massage clinic with Instagram booking.',
+      tech: ['Healthcare', 'Live Website', 'Instagram Booking'],
+      url: 'https://www.valleycarecentre.com/',
+      cta: 'Visit Live Site'
+    },
+    {
+      tag: 'Food Brand',
+      title: 'Tabea Foods',
+      desc: 'Homemade achaar (pickle) brand with products, reels, gallery and Instagram ordering.',
+      tech: ['Food Brand', 'Product Showcase', 'Instagram Ordering'],
+      url: 'https://static-sites-4zj2.onrender.com/tabea-foods',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Healthcare',
+      title: 'Valley Care Centre (Demo)',
+      desc: 'Chiropractic, hijama, acupuncture and massage clinic with Instagram booking.',
+      tech: ['Healthcare', 'Clinic Web', 'Instagram Booking'],
+      url: 'https://static-sites-4zj2.onrender.com/valley-care',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Education',
+      title: "The Scholar's Library",
+      desc: '24x7 study space and reading room with 80+ cabins, WiFi, lockers, canteen and printing.',
+      tech: ['Education', '24x7 Study Space', 'Facility Portal'],
+      url: 'https://static-sites-4zj2.onrender.com/scholars-library',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Healthcare',
+      title: 'Mir Medicate',
+      desc: 'Established pharmacy near Arwani Bridge, offering essential medicines and general physician consultation.',
+      tech: ['Healthcare', 'Pharmacy', 'Consultation'],
+      url: 'https://static-sites-4zj2.onrender.com/mir-medicate',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Fashion',
+      title: 'FLOCX FASHION',
+      desc: 'Premium trendy kids wear for boys and girls, featuring the latest designs in Bijbehara.',
+      tech: ['Fashion', 'Kidswear', 'WhatsApp Ordering'],
+      url: 'https://static-sites-4zj2.onrender.com/flocx-fashion',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Restaurant',
+      title: 'Wah Kabab',
+      desc: 'Restaurant website with menu, videos, gallery, reviews and table booking.',
+      tech: ['Restaurant', 'Menu & Gallery', 'Table Booking'],
+      url: 'https://static-sites-4zj2.onrender.com/wah-kabab',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Matrimony',
+      title: 'KHANDAR',
+      desc: 'Matrimonial platform where profiles are backed by short interest videos.',
+      tech: ['Matrimony', 'Video Profiles', 'Platform UI'],
+      url: 'https://static-sites-4zj2.onrender.com/khandar',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Healthcare',
+      title: 'Aakash Unani & Ayurvedic',
+      desc: 'Clinic website with treatments, doctor profile, online consultation and WhatsApp booking.',
+      tech: ['Healthcare', 'Unani & Ayurvedic', 'WhatsApp Booking'],
+      url: 'https://static-sites-4zj2.onrender.com/aakash-unani',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Profile',
+      title: 'Developer',
+      desc: 'Developer profile and contact details.',
+      tech: ['Profile', 'Core Vision', 'Backend Developer'],
+      url: 'https://static-sites-4zj2.onrender.com/developer',
+      cta: 'Visit Website'
+    },
+    {
+      tag: 'Portfolio',
+      title: 'Moneesa Ashraf',
+      desc: 'Developer portfolio: skills, experience and contact details.',
+      tech: ['Portfolio', '.NET Developer', 'Skills & Contact'],
+      url: 'https://static-sites-4zj2.onrender.com/moneesa',
+      cta: 'Visit Website'
+    }
   ],
   specialties: [
     { tag: '01 · Architecture', title: 'Clean RESTful Web APIs', desc: 'Designing versioned, documented ASP.NET Core & Spring Boot endpoints with Swagger, validation, and predictable error contracts.', tech: ['.NET 8 / 10', 'Spring Boot', 'Swagger'] },
@@ -126,7 +211,7 @@ const I = {
   pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'
 };
 const C = [];
-if (DEV.email) C.push([I.mail, 'Email', DEV.email, 'mailto:' + DEV.email, DEV.email]);
+if (DEV.email) C.push([I.mail, 'Email', DEV.email, 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(DEV.email), DEV.email]);
 if (DEV.phone) C.push([I.phone, 'Call', DEV.phone, 'tel:' + clean(DEV.phone), DEV.phone]);
 if (DEV.whatsapp) C.push([I.chat, 'WhatsApp', 'Chat with me', 'https://wa.me/' + clean(DEV.whatsapp), '']);
 if (DEV.linkedin) C.push([I.in, 'LinkedIn', 'zahid-farooq-dar', DEV.linkedin, DEV.linkedin]);
@@ -138,18 +223,20 @@ $('cons').addEventListener('click', async e => {
   try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied!'; say('Copied to clipboard'); setTimeout(() => b.textContent = 'Copy', 1600); } catch (_) { }
 });
 
-// Contact form -> opens the email app with the message filled in
+// Contact form -> opens Gmail compose directly with fields filled in
 $('fine').textContent = DEV.email ? `Messages go to ${DEV.email}` : '';
 $('cf').addEventListener('submit', e => {
   e.preventDefault();
   const n = $('fn').value.trim(), m = $('fe').value.trim(), t = $('fm').value.trim();
   if (!n || !/^\S+@\S+\.\S+$/.test(m) || !t) { say('Please fill in your name, a valid email and a message'); return; }
-  const body = `${t}
+  const to = encodeURIComponent(DEV.email || 'raahizaahid@gmail.com');
+  const subject = encodeURIComponent('Portfolio enquiry from ' + n);
+  const body = encodeURIComponent(`${t}
 
 From: ${n}
-Email: ${m}`;
-  location.href = `mailto:${DEV.email}?subject=${encodeURIComponent('Portfolio enquiry from ' + n)}&body=${encodeURIComponent(body)}`;
-  say('Opening your email app…');
+Email: ${m}`);
+  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${subject}&body=${body}`, '_blank', 'noopener');
+  say('Opening Gmail…');
 });
 
 // Menu overlay
