@@ -31,6 +31,30 @@ const DEV = {
   },
   projects: [
     {
+      tag: 'Flagship Platform',
+      title: 'Core Vision',
+      desc: 'Scalable educational platform backend powering course delivery, user authentication, and payment workflows.',
+      tech: ['ASP.NET Core', 'SQL Server', 'REST API'],
+      url: 'https://github.com/ZahidFarooqDar/CoreVision',
+      cta: 'Open on GitHub'
+    },
+    {
+      tag: 'API & Payments',
+      title: 'Payment & Auth Gateway',
+      desc: 'Secure role-based authentication with JWT & OAuth paired with Stripe and Razorpay webhook integrations.',
+      tech: ['C#', 'JWT / OAuth', 'Stripe & Razorpay'],
+      url: 'https://github.com/ZahidFarooqDar',
+      cta: 'Explore GitHub'
+    },
+    {
+      tag: 'Cloud Messaging',
+      title: 'Async Event Pipeline',
+      desc: 'High-throughput background processing and caching layer built with Redis, AWS S3, SNS, and SQS.',
+      tech: ['AWS SNS / SQS', 'Redis', 'AWS S3'],
+      url: 'https://github.com/ZahidFarooqDar',
+      cta: 'Explore GitHub'
+    },
+    {
       tag: 'Healthcare · Live Site',
       title: 'Valley Care Centre',
       desc: 'Chiropractic, hijama, acupuncture and massage clinic with Instagram booking.',
@@ -100,22 +124,6 @@ const DEV = {
       desc: 'Clinic website with treatments, doctor profile, online consultation and WhatsApp booking.',
       tech: ['Healthcare', 'Unani & Ayurvedic', 'WhatsApp Booking'],
       url: 'https://static-sites-4zj2.onrender.com/aakash-unani',
-      cta: 'Visit Website'
-    },
-    {
-      tag: 'Profile',
-      title: 'Developer',
-      desc: 'Developer profile and contact details.',
-      tech: ['Profile', 'Core Vision', 'Backend Developer'],
-      url: 'https://static-sites-4zj2.onrender.com/developer',
-      cta: 'Visit Website'
-    },
-    {
-      tag: 'Portfolio',
-      title: 'Moneesa Ashraf',
-      desc: 'Developer portfolio: skills, experience and contact details.',
-      tech: ['Portfolio', '.NET Developer', 'Skills & Contact'],
-      url: 'https://static-sites-4zj2.onrender.com/moneesa',
       cta: 'Visit Website'
     }
   ],
