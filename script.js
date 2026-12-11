@@ -13,8 +13,8 @@ const DEV = {
   intro: 'I build secure, scalable Web APIs and backend systems that power real products.',
   trust: '3+ years building REST APIs with .NET and Spring Boot',
   photos: [
-    '/assets/developer/zahid.jpg',
-    'https://media.licdn.com/dms/image/v2/D5603AQEyV4pm3LBJ3g/profile-displayphoto-crop_800_800/B56Zs6mM6lHYAI-/0/1766214653147?e=1796860800&v=beta&t=m8eU0xgSKB_OqgvBkCK33x-LoS_MIcWVkF8eXlhKNyY'
+    'https://media.licdn.com/dms/image/v2/D5603AQEyV4pm3LBJ3g/profile-displayphoto-crop_800_800/B56Zs6mM6lHYAI-/0/1766214653147?e=1798675200&v=beta&t=4i1VTCF1mZ6IpdKv4xqfPE25kNQcbStgMMODmqYzjpw',
+    '/assets/developer/zahid.jpg'
   ],
   email: 'raahizaahid@gmail.com',
   phone: '',
@@ -31,12 +31,22 @@ const DEV = {
   },
   projects: [
     {
+      tag: 'P2P Web App · Live Site',
+      title: 'NearDrop',
+      desc: 'Browser-to-browser peer-to-peer file sharing up to 100 MB and ephemeral chat powered by Angular and WebRTC.',
+      tech: ['Angular', 'WebRTC', 'Live Website'],
+      url: 'https://neardropservice.onrender.com/',
+      cta: 'Visit Live Site',
+      live: true
+    },
+    {
       tag: 'Flagship Platform',
       title: 'Core Vision',
       desc: 'Scalable educational platform backend powering course delivery, user authentication, and payment workflows.',
       tech: ['ASP.NET Core', 'SQL Server', 'REST API'],
       url: 'https://github.com/ZahidFarooqDar/CoreVision',
-      cta: 'Open on GitHub'
+      cta: 'Open on GitHub',
+      live: false
     },
     {
       tag: 'API & Payments',
@@ -44,7 +54,8 @@ const DEV = {
       desc: 'Secure role-based authentication with JWT & OAuth paired with Stripe and Razorpay webhook integrations.',
       tech: ['C#', 'JWT / OAuth', 'Stripe & Razorpay'],
       url: 'https://github.com/ZahidFarooqDar',
-      cta: 'Explore GitHub'
+      cta: 'Explore GitHub',
+      live: false
     },
     {
       tag: 'Cloud Messaging',
@@ -52,7 +63,8 @@ const DEV = {
       desc: 'High-throughput background processing and caching layer built with Redis, AWS S3, SNS, and SQS.',
       tech: ['AWS SNS / SQS', 'Redis', 'AWS S3'],
       url: 'https://github.com/ZahidFarooqDar',
-      cta: 'Explore GitHub'
+      cta: 'Explore GitHub',
+      live: false
     },
     {
       tag: 'Healthcare · Live Site',
@@ -60,15 +72,17 @@ const DEV = {
       desc: 'Chiropractic, hijama, acupuncture and massage clinic with Instagram booking.',
       tech: ['Healthcare', 'Live Website', 'Instagram Booking'],
       url: 'https://www.valleycarecentre.com/',
-      cta: 'Visit Live Site'
+      cta: 'Visit Live Site',
+      live: true
     },
     {
-      tag: 'Food Brand',
+      tag: 'Food Brand · Live Site',
       title: 'Tabea Foods',
       desc: 'Homemade achaar (pickle) brand with products, reels, gallery and Instagram ordering.',
       tech: ['Food Brand', 'Product Showcase', 'Instagram Ordering'],
       url: 'https://static-sites-4zj2.onrender.com/tabea-foods',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
       tag: 'Healthcare',
@@ -76,55 +90,62 @@ const DEV = {
       desc: 'Chiropractic, hijama, acupuncture and massage clinic with Instagram booking.',
       tech: ['Healthcare', 'Clinic Web', 'Instagram Booking'],
       url: 'https://static-sites-4zj2.onrender.com/valley-care',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: false
     },
     {
-      tag: 'Education',
+      tag: 'Education · Live Site',
       title: "The Scholar's Library",
       desc: '24x7 study space and reading room with 80+ cabins, WiFi, lockers, canteen and printing.',
       tech: ['Education', '24x7 Study Space', 'Facility Portal'],
       url: 'https://static-sites-4zj2.onrender.com/scholars-library',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
-      tag: 'Healthcare',
+      tag: 'Healthcare · Live Site',
       title: 'Mir Medicate',
       desc: 'Established pharmacy near Arwani Bridge, offering essential medicines and general physician consultation.',
       tech: ['Healthcare', 'Pharmacy', 'Consultation'],
       url: 'https://static-sites-4zj2.onrender.com/mir-medicate',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
-      tag: 'Fashion',
+      tag: 'Fashion · Live Site',
       title: 'FLOCX FASHION',
       desc: 'Premium trendy kids wear for boys and girls, featuring the latest designs in Bijbehara.',
       tech: ['Fashion', 'Kidswear', 'WhatsApp Ordering'],
       url: 'https://static-sites-4zj2.onrender.com/flocx-fashion',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
-      tag: 'Restaurant',
+      tag: 'Restaurant · Live Site',
       title: 'Wah Kabab',
       desc: 'Restaurant website with menu, videos, gallery, reviews and table booking.',
       tech: ['Restaurant', 'Menu & Gallery', 'Table Booking'],
       url: 'https://static-sites-4zj2.onrender.com/wah-kabab',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
-      tag: 'Matrimony',
+      tag: 'Matrimony · Live Site',
       title: 'KHANDAR',
       desc: 'Matrimonial platform where profiles are backed by short interest videos.',
       tech: ['Matrimony', 'Video Profiles', 'Platform UI'],
       url: 'https://static-sites-4zj2.onrender.com/khandar',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     },
     {
-      tag: 'Healthcare',
+      tag: 'Healthcare · Live Site',
       title: 'Aakash Unani & Ayurvedic',
       desc: 'Clinic website with treatments, doctor profile, online consultation and WhatsApp booking.',
       tech: ['Healthcare', 'Unani & Ayurvedic', 'WhatsApp Booking'],
       url: 'https://static-sites-4zj2.onrender.com/aakash-unani',
-      cta: 'Visit Website'
+      cta: 'Visit Website',
+      live: true
     }
   ],
   specialties: [
@@ -175,9 +196,13 @@ function skills(cat) {
 skills('All');
 $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (b) skills(b.dataset.c); });
 
-// Carousel builder
+// Carousel builder (supports dynamic re-filtering)
+const carTimers = {};
 function carousel(trackId, dotsId, items, cls, withLink) {
   const track = $(trackId), dotsEl = $(dotsId);
+  if (carTimers[trackId]) clearInterval(carTimers[trackId]);
+  track.scrollLeft = 0;
+
   track.innerHTML = items.map(it => {
     const title = it.title.replace(/^(\S+)(.*)$/, (m, a, b) => a + (b ? '<span class="serif">' + b + '</span>' : ''));
     const action = withLink && it.url
@@ -186,22 +211,52 @@ function carousel(trackId, dotsId, items, cls, withLink) {
     return `<article class="sl ${cls}"><div><span class="tag">${it.tag}</span><h3>${title}</h3><p>${it.desc}</p></div>
   <div class="sf"><div class="mt">${it.tech.map(t => `<span>${t}</span>`).join('')}</div>${action}</div></article>`;
   }).join('');
+
   dotsEl.innerHTML = items.map((_, i) => `<button type="button" class="dot ${i ? '' : 'on'}" data-i="${i}" aria-label="Go to slide ${i + 1}"></button>`).join('');
+
   const slides = [...track.children], dots = [...dotsEl.children];
-  const step = () => slides[0].offsetWidth + 20;
-  track.addEventListener('scroll', () => {
+  const step = () => (slides[0]?.offsetWidth || 300) + 20;
+
+  track.onscroll = () => {
     const i = Math.min(slides.length - 1, Math.max(0, Math.round(track.scrollLeft / step())));
     dots.forEach((d, k) => d.classList.toggle('on', k === i));
-  }, { passive: true });
-  dotsEl.addEventListener('click', e => { const d = e.target.closest('[data-i]'); if (d) track.scrollTo({ left: d.dataset.i * step(), behavior: 'smooth' }); });
-  let timer = setInterval(() => {
+  };
+  dotsEl.onclick = e => {
+    const d = e.target.closest('[data-i]');
+    if (d) track.scrollTo({ left: d.dataset.i * step(), behavior: 'smooth' });
+  };
+
+  carTimers[trackId] = setInterval(() => {
+    if (!slides.length) return;
     const n = (dots.findIndex(d => d.classList.contains('on')) + 1) % slides.length;
     track.scrollTo({ left: n * step(), behavior: 'smooth' });
   }, 6000);
-  ['pointerenter', 'touchstart'].forEach(ev => track.addEventListener(ev, () => clearInterval(timer), { passive: true }));
+
+  ['pointerenter', 'touchstart'].forEach(ev =>
+    track.addEventListener(ev, () => clearInterval(carTimers[trackId]), { passive: true, once: true })
+  );
 }
-carousel('pc', 'pd', DEV.projects, 'dk', true);
+
+function renderProjects(filter) {
+  const list = filter === 'live' ? DEV.projects.filter(p => p.live) : DEV.projects;
+  carousel('pc', 'pd', list, 'dk', true);
+}
+
+renderProjects('all');
 carousel('sc', 'sd', DEV.specialties, 'lt', false);
+
+$('ptabs').addEventListener('click', e => {
+  const btn = e.target.closest('[data-pf]');
+  if (!btn) return;
+  const f = btn.dataset.pf;
+  [...$('ptabs').children].forEach(b => {
+    const active = b.dataset.pf === f;
+    b.classList.toggle('on', active);
+    b.setAttribute('aria-selected', active);
+  });
+  renderProjects(f);
+});
+
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-prev]'), n = e.target.closest('[data-next]');
   if (p || n) { const t = $((p || n).dataset.prev || (p || n).dataset.next); const s = t.children[0].offsetWidth + 20; t.scrollBy({ left: p ? -s : s, behavior: 'smooth' }); }

@@ -544,6 +544,10 @@ h2 .serif {
   margin: 26px 0 22px
 }
 
+.p-tabs {
+  margin: 18px 0 0;
+}
+
 .tab {
   padding: 9px 20px;
   border-radius: 999px;
